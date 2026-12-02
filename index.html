@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Steel Serpents: Hidden Jericho</title>
+<style>
+/* VOICE occasion, hushed: a stealth game's chapter select
+   IDEA the mission file on a field radio's screen: the chapters as entries, the next one lit
+   PICTURE the chapter list itself, the route through the fortress from the boat to the walker bay
+   COLOUR night ground #0b1013, ink #d5dde0, cold blue-grey #8fb6c2, Chandler's amber #d9a441
+   TYPE system sans, sober; the title large and quiet
+   LAYOUT title over the list on every width; one column, the list the page */
+:root{color-scheme:dark;--bg:#0b1013;--panel:#111a1f;--ink:#d5dde0;--mid:#8a9aa2;--line:#25333a;--accent:#8fb6c2;--amber:#d9a441}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;padding:clamp(28px,6vw,72px) max(5vw,16px,env(safe-area-inset-right,0px)) 48px max(5vw,16px,env(safe-area-inset-left,0px))}
+main{max-width:760px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.sub{color:var(--mid);margin:0 0 36px;max-width:60ch}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+li{border-bottom:1px solid var(--line)}
+a.ch{display:grid;grid-template-columns:7.5em 1fr auto;gap:16px;align-items:baseline;padding:18px 4px;color:var(--ink);text-decoration:none}
+a.ch:hover,a.ch:focus-visible{background:var(--panel);outline:none}
+a.ch:hover .go,a.ch:focus-visible .go{color:var(--accent)}
+.part{color:var(--mid);font-size:14px}
+.name{font-size:20px;font-weight:600}
+.what{display:block;color:var(--mid);font-size:14px;font-weight:400;margin-top:2px}
+.go{color:var(--line);font-size:14px;white-space:nowrap}
+.note{color:var(--mid);font-size:14px;margin-top:36px;max-width:64ch}
+.note b{color:var(--ink);font-weight:600}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:6px 24px;margin:12px 0 0;padding:0;list-style:none;border:0}
+.keys li{border:0;font-size:14px;color:var(--mid)}
+kbd{font:13px ui-monospace,monospace;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:1px 5px}
+@media(max-width:560px){a.ch{grid-template-columns:1fr auto}.part{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main>
+<h1>Steel Serpents: Hidden Jericho</h1>
+<p class="sub">The prologue. Coral goes in alone, 300 km off the coast of Maine, to find out what the fortress is building under its sea pen. Play the chapters in order; each one opens in your browser, no install.</p>
+<ol id="chapters"></ol>
+<p class="note"><b>Controls.</b> Keyboard and mouse, or a gamepad.</p>
+<ul class="keys">
+  <li><kbd>W A S D</kbd> or arrows: move</li>
+  <li>Mouse: look</li>
+  <li><kbd>C</kbd>: crouch</li>
+  <li><kbd>E</kbd>: use, in reach</li>
+  <li>Left click: fire the dart</li>
+  <li><kbd>Space</kbd> or <kbd>Enter</kbd>: next line</li>
+  <li>Hold <kbd>Space</kbd> or <kbd>Esc</kbd>: skip a scene</li>
+</ul>
+<p class="note">Each chapter is one large page (tens of megabytes) that unpacks itself in the browser, so the first load takes a moment. Sound starts with your first key press or click. A desktop browser with a GPU plays it best.</p>
+<p class="note">Made with <a href="https://github.com/zombico/mojulo" style="color:var(--accent)">mojulo</a> from a recipe, <a href="recipe/world.json" style="color:var(--accent)">recipe/world.json</a>.</p>
+</main>
+<script>
+{
+  const CH = [
+    ['supply-boat', 'The supply boat', 'Aboard the run into the fortress: the bow, the pipe run, the cargo, the package.'],
+    ['hangar-dock', 'The hangar dock', 'Off the boat in the sea pen: the head quay to the stair door.'],
+    ['cliff-yard', 'The cliff yard', 'The clifftop yard, floodlit, to the research wing.'],
+    ['research-wing', 'The research wing', 'The labs, the instrument hall, the freight lift.'],
+    ['prototype-bay-1', 'Prototype bay 1', 'The caged walker and its test console.'],
+    ['prototype-bay-2', 'Prototype bay 2', 'The assembly line’s diagnostics, the service passage.'],
+    ['engineering-lab', 'The engineering lab', 'The design boards, and Commander Krait.'],
+    ['aftermath', 'The walker bay', 'What comes up out of the floor.'],
+  ];
+  const ol = document.getElementById('chapters');
+  CH.forEach(([id, name, what]) => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    a.className = 'ch'; a.href = 'play/' + id + '.html';
+    const p = document.createElement('span'); p.className = 'part'; p.textContent = 'Prologue';
+    const n = document.createElement('span'); n.className = 'name'; n.textContent = name;
+    const w = document.createElement('span'); w.className = 'what'; w.textContent = what; n.appendChild(w);
+    const g = document.createElement('span'); g.className = 'go'; g.textContent = 'Play ›';
+    a.append(p, n, g); li.appendChild(a); ol.appendChild(li);
+  });
+}
+</script>
+</body>
+</html>
