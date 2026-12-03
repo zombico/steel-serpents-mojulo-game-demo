@@ -64,6 +64,4 @@ the chapters go in `play/`, each packed by the second.
 - Krait is played by the garrison's figure, and carries a carbine rather than a pistol.
 - In the walker bay the submarine is the vehicle library's attack submarine with no bay doors: the walker drives onto
   its deck and is gone. There is no great door out to the sea.
-- Coral crouches, crawls, climbs up, vaults, rolls and throws in her own moves, but hanging from a ledge and shimmying
-  along it still play the jump's flight: she was not made with those two poses.
 - The chapter list is the shell's general one: it heads the list "Modes" and its panel says "Players".
