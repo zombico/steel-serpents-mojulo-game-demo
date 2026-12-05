@@ -34,6 +34,10 @@ Keyboard and mouse, or a gamepad.
 - `Space` or `Enter`: the next line of dialogue. Hold `Space` or press `Esc`: skip a scene.
 - The ☰ button (or the gamepad's start): pause, restart, the controls, sound.
 
+**Spotted up close.** When a guard sees you from a few metres off, time slows for three seconds: SPOTTED, the screen
+drained and cold, a mark over the guard who saw you. Put him down in that time (a dart, a takedown, your fists) and
+nobody knows; let it run out and the alarm goes up and he radios it in.
+
 Sound starts with the first key press or click. A desktop browser with a GPU plays it best.
 
 ## Credits
