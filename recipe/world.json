@@ -38,7 +38,7 @@
           0,
           -37.6
         ],
-        "heading": 90,
+        "heading": 0,
         "guards": [
           {
             "wears": "rifleman",
@@ -108,19 +108,6 @@
             "to": [
               -16,
               -40
-            ]
-          },
-          {
-            "wears": "breacher",
-            "id": "door-sentry",
-            "kind": "post",
-            "at": [
-              -22,
-              4
-            ],
-            "facing": [
-              -10,
-              4
             ]
           }
         ],
