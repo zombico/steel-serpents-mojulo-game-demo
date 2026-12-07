@@ -11,16 +11,18 @@ files.
 
 ## The chapters
 
+The game opens on the supply boat already tied up in the fortress's sea pen: a short cinematic, then Chandler briefs
+Coral on the mission before you take over.
+
 | | Chapter | Page |
 |---|---|---|
-| 1 | The supply boat | `play/supply-boat.html` |
-| 2 | The hangar dock | `play/hangar-dock.html` |
-| 3 | The cliff yard | `play/cliff-yard.html` |
-| 4 | The research wing | `play/research-wing.html` |
-| 5 | Prototype bay 1 | `play/prototype-bay-1.html` |
-| 6 | Prototype bay 2 | `play/prototype-bay-2.html` |
-| 7 | The engineering lab | `play/engineering-lab.html` |
-| 8 | The walker bay | `play/aftermath.html` |
+| 1 | The hangar dock | `play/hangar-dock.html` |
+| 2 | The cliff yard | `play/cliff-yard.html` |
+| 3 | The research wing | `play/research-wing.html` |
+| 4 | Prototype bay 1 | `play/prototype-bay-1.html` |
+| 5 | Prototype bay 2 | `play/prototype-bay-2.html` |
+| 6 | The engineering lab | `play/engineering-lab.html` |
+| 7 | The walker bay | `play/aftermath.html` |
 
 Each chapter is one packed page: its script is gzipped and the browser unpacks it as it opens, so a chapter is a
 fraction of its full size to download. The first load of each still takes a moment.
