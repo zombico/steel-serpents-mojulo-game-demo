@@ -1,7 +1,7 @@
-# Steel Serpents: Hidden Jericho
+# Steel Serpents
 
 A stealth game's prologue, made with [mojulo](https://github.com/zombico/mojulo) from one recipe. Coral goes in alone,
-300 km off the coast of Maine, to find out what the fortress of Hidden Jericho is building under its sea pen.
+300 km off the coast of Maine, to find out what the fortress is building under its sea pen.
 
 **Play it:** https://zombico.github.io/steel-serpents-mojulo-game-demo/
 
@@ -11,8 +11,8 @@ files.
 
 ## The chapters
 
-The game opens on the supply boat already tied up in the fortress's sea pen: a short cinematic, then Chandler briefs
-Coral on the mission before you take over.
+The game opens on the supply boat already tied up in the fortress's sea pen: a short cinematic and a word from
+Chandler, then you take over. He talks you through the rest on the radio as you play.
 
 | | Chapter | Page |
 |---|---|---|
