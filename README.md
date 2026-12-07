@@ -31,8 +31,10 @@ fraction of its full size to download. The first load of each still takes a mome
 
 Keyboard and mouse, or a gamepad.
 
-- `W` `A` `S` `D` or the arrows: move. The mouse looks.
-- `C`: crouch. `E`: use what is in reach. Left click: fire the dart.
+- `W` `A` `S` `D` or the arrows: move. The mouse looks (click once to capture it). `Space`: dive.
+- `C`: crouch; hold `C` to lie down. `E`: use what is in reach, take down a guard from behind, or drag a sleeping one.
+- Hold the right mouse to aim, then left click to fire a dart. A dart puts a guard to sleep in a few seconds.
+- Hold `G` for the weapon menu: choose "unarmed" and left click punches. A full jab, cross, hook puts a guard down.
 - `Space` or `Enter`: the next line of dialogue. Hold `Space` or press `Esc`: skip a scene.
 - The ☰ button (or the gamepad's start): pause, restart, the controls, sound.
 
